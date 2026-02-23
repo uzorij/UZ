@@ -1,0 +1,74 @@
+<header class="site-header">
+  <div class="container nav-wrapper">
+    <a class="brand" href="#" aria-label="UZ Growth home">
+      <img src="assets/images/uz-growth-logo.svg" alt="UZ Growth logo" class="logo" />
+      <span>{{ companyName }}</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a href="#products">Products</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="badge">Brand-forward Angular Website Template</p>
+        <h1>{{ headline }}</h1>
+        <p>{{ heroDescription }}</p>
+        <button type="button" class="cta-btn" (click)="featuredMessage = 'Explore our bestsellers and customize this template for your own brand.'">
+          Discover More
+        </button>
+      </div>
+      <div class="hero-visual">
+        <img src="assets/images/hero-products.svg" alt="Assorted snacks and drinks illustration" />
+      </div>
+    </div>
+  </section>
+
+  <section id="products" class="products">
+    <div class="container">
+      <h2>Product Categories</h2>
+      <p class="section-subtitle">Each card demonstrates Angular data binding and click interaction.</p>
+
+      <article class="featured-message" aria-live="polite">
+        {{ featuredMessage }}
+      </article>
+
+      <div class="category-grid">
+        <section class="category-card" *ngFor="let category of categories">
+          <h3>{{ category.title }}</h3>
+          <div class="product-grid">
+            <article class="product-card" *ngFor="let product of category.products">
+              <img [src]="product.image" [alt]="product.name" />
+              <h4>{{ product.name }}</h4>
+              <p>{{ product.description }}</p>
+              <button type="button" (click)="onFeatureProduct(product)">Feature Product</button>
+            </article>
+          </div>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="container">
+      <h2>About This Template</h2>
+      <p>
+        Inspired by editorial-style layouts and visual-first brand showcases, this foundation helps beginners and
+        intermediate developers launch responsive product websites quickly in Angular.
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer id="contact" class="site-footer">
+  <div class="container">
+    <p>&copy; {{ currentYear }} {{ companyName }}. All rights reserved.</p>
+  </div>
+</footer>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 60" role="img" aria-labelledby="title desc">
+  <title id="title">UZ Growth logo</title>
+  <desc id="desc">Colorful UZG logo text with growth accent.</desc>
+  <rect width="180" height="60" rx="12" fill="#ffffff"/>
+  <text x="10" y="39" font-family="Arial, sans-serif" font-size="34" font-weight="700">
+    <tspan fill="#22c55e">U</tspan><tspan fill="#f97316">Z</tspan><tspan fill="#16a34a">G</tspan>
+  </text>
+  <text x="74" y="39" font-family="Arial, sans-serif" font-size="24" font-weight="600" fill="#ef4444">rowth</text>
+</svg>
